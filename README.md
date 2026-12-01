@@ -20,7 +20,7 @@
 <br/>
 
 
-- 📚 I have completed my PG-Diploma at CDAC-ACTS in DHPCSA(High performance computing & DevOps).
+- 📚 Working at Citiustech Helathcare Technology
 - 💥 I’m currently learning more about HPC & Devops.
 - 👯 I’m looking to collaborate on software development.
 - 🤔 I’m looking for help with Open Source Project.
